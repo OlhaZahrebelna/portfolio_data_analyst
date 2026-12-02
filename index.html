@@ -165,8 +165,8 @@
   @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
 
   /* ---------- fade in ---------- */
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
-  .reveal.in{opacity:1;transform:translateY(0);}
+  .reveal.in{animation:reveal-in .6s ease;}
+  @keyframes reveal-in{from{transform:translateY(18px);}to{transform:translateY(0);}}
 
   /* ---------- about ---------- */
   .about-grid{display:grid;grid-template-columns:0.9fr 1.4fr;gap:64px;}
@@ -310,8 +310,8 @@
     <div>
       <div class="eyebrow">Data Analyst</div>
       <h1>Turning raw data into <span class="accent">clear decisions.</span></h1>
-      <div class="role">SQL · Power BI · Dashboards · Statistical Analysis</div>
-      <p class="pitch">I turn scattered, messy data into answers people can act on. 20+ applied data projects, hands-on experience with datasets of 1.7M+ records, and a habit of building dashboards and analyses that stakeholders actually use — not reports that sit in a folder.</p>
+      <div class="role">SQL · Snowflake · Python · Power BI</div>
+      <p class="pitch">I use SQL, Snowflake, and Python to validate data and answer business questions. I build dashboards in Power BI and Sigma BI so teams can track KPIs and investigate changes.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="mailto:zahrebelnaolha2@gmail.com">Get in touch ↗</a>
         <a class="btn btn-ghost" href="https://github.com/OlhaZahrebelna" target="_blank" rel="noopener">GitHub ↗</a>
@@ -334,20 +334,11 @@
   <div class="about-grid">
     <div class="about-head reveal">
       <div class="eyebrow">About</div>
-      <h2>From dispensing precision to reading the numbers.</h2>
+      <h2>Data quality, reporting, and experimentation</h2>
     </div>
     <div class="about-body reveal">
-      <p>Before transitioning into data analytics, I spent seven years as a Deputy Pharmacy Manager, using demand forecasting and inventory analysis to <strong>increase revenue by 13%</strong> and help the pharmacy rank among the <strong>top three most profitable</strong> locations in its network.</p>
-      <p>Since moving into data full-time, I've completed <strong>20+ applied data projects</strong> spanning SQL analysis, KPI dashboards, A/B testing and statistical reporting, and worked as a Data Operations Analyst handling <strong>1.7M+ records</strong> across Salesforce and Reltio, building Sigma BI dashboards that cut client-insight lookup time from 15 minutes to 2.</p>
-      <p>What I bring is the combination that's often missing: <strong>business fluency</strong> from years of owning P&amp;L-level decisions, and <strong>hands-on analytics skill</strong> — writing SQL to answer real business questions, building Power BI dashboards with DAX, and running statistical tests rather than eyeballing a trend line.</p>
-      <p>I'm currently focused on roles where I can turn raw, messy data into reporting a team actually relies on.</p>
-      <div class="pivot-strip">
-        <span class="step">Pharmacy operations</span>
-        <span class="arrow">→</span>
-        <span class="step">Data Operations Analyst</span>
-        <span class="arrow">→</span>
-        <span class="step">Applied Data Analytics</span>
-      </div>
+      <p>As a Data Operations Analyst at Workday, I used SQL and Snowflake to extract <strong>1.7M+ records</strong> and helped identify <strong>1.07M+ records eligible for cleanup</strong> based on business and retention rules. I built a Sigma BI dashboard that reduced per-customer analysis time from <strong>15 minutes to 2 minutes</strong>.</p>
+      <p>My portfolio covers <strong>A/B test analysis</strong>, <strong>Power BI dashboards</strong>, and <strong>Python data pipelines</strong>. I compare campaign performance across variants, build dashboards with DAX, and validate data before it goes into reports.</p>
     </div>
   </div>
 </section>
